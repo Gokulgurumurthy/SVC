@@ -1,0 +1,12 @@
+.hero-image {
+    background: url("https://wallpapercave.com/wp/wp2178500.jpg" );
+    background-repeat: no-repeat;
+    background-position: 10%;
+    background-size: cover;
+    height: 45vh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
